@@ -1,2 +1,0 @@
-[console_scripts]
-vaultforge = vaultforge.cli:main
